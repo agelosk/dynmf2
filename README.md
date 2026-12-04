@@ -1,5 +1,5 @@
 # DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation
-### [Paper](https://arxiv.org/abs/2611.34931)
+### [Project Page](https://agelosk.github.io/dynmf2/) | [Paper](https://arxiv.org/abs/2611.34931)
 
 [Agelos Kratimenos](https://agelosk.github.io/)<sup>1*</sup>,
 [Yile Hua](https://huayile.github.io/)<sup>1*</sup>,
