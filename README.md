@@ -2,7 +2,7 @@
 ### [Paper](https://arxiv.org/abs/2611.34931)
 
 [Agelos Kratimenos](https://agelosk.github.io/)<sup>1*</sup>,
-Yile Hua<sup>1*</sup>,
+[Yile Hua](https://huayile.github.io/)<sup>1*</sup>,
 [Kostas Daniilidis](https://www.cis.upenn.edu/~kostas/)<sup>1,2</sup>  
 <sup>1</sup>University of Pennsylvania &nbsp; <sup>2</sup>Robotics Institute, Athena RC  
 <sup>*</sup>Equal contribution
